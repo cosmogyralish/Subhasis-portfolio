@@ -1,0 +1,96 @@
+# Site editor settings. Edits are saved as changes to the "staging" branch,
+# so nothing reaches the live site until it is approved and merged to main.
+backend:
+  name: github
+  repo: cosmogyralish/Subhasis-portfolio
+  branch: staging
+
+media_folder: assets
+public_folder: /assets
+site_url: https://subhasisbehera.in
+display_url: https://subhasisbehera.in
+
+collections:
+  - name: pages
+    label: Site text
+    files:
+      - name: about
+        label: About me
+        file: content/about.json
+        fields:
+          - { label: Small label, name: kicker, widget: string }
+          - { label: Headline, name: headline, widget: string }
+          - { label: Paragraph, name: body, widget: text }
+
+      - name: projects
+        label: Projects
+        file: content/projects.json
+        fields:
+          - { label: Small label, name: kicker, widget: string }
+          - { label: Section title, name: headline, widget: string }
+          - { label: Intro line, name: intro, widget: text }
+          - label: Project cards (1 to 4)
+            name: cases
+            widget: list
+            label_singular: project card
+            summary: "{{fields.title}}"
+            fields:
+              - { label: Title (new line = second line), name: title, widget: text }
+              - { label: Category, name: tag, widget: string }
+              - { label: Description, name: description, widget: text }
+              - { label: Link, name: link, widget: string }
+              - { label: Credit, name: by, widget: string }
+              - { label: Button text, name: cta, widget: string }
+          - label: Case 5, mobile app
+            name: app
+            widget: object
+            fields:
+              - { label: Title (new line = second line), name: title, widget: text }
+              - { label: Category, name: tag, widget: string }
+              - { label: Description, name: description, widget: text }
+              - label: Bullet points
+                name: points
+                widget: list
+                field: { label: Point, name: point, widget: string }
+              - { label: Credit, name: by, widget: string }
+              - { label: Tools line, name: meta, widget: string }
+
+      - name: experience
+        label: Experience
+        file: content/experience.json
+        fields:
+          - { label: Small label, name: kicker, widget: string }
+          - { label: Section title, name: headline, widget: string }
+          - { label: Intro line, name: intro, widget: text }
+          - label: Jobs (newest first)
+            name: jobs
+            widget: list
+            label_singular: job
+            summary: "{{fields.role}} · {{fields.company}}"
+            fields:
+              - { label: Role, name: role, widget: string }
+              - { label: Company, name: company, widget: string }
+              - { label: Time there (e.g. 2.5 years), name: duration, widget: string }
+              - { label: Dates and city, name: dates, widget: string }
+              - { label: Summary, name: summary, widget: text }
+              - label: Tags
+                name: tags
+                widget: list
+                field: { label: Tag, name: tag, widget: string }
+              - label: What I did
+                name: bullets
+                widget: list
+                field: { label: Point, name: point, widget: text }
+          - label: Education
+            name: education
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - { label: Name, name: name, widget: string }
+              - { label: Detail, name: detail, widget: string }
+          - label: Started young box
+            name: story
+            widget: object
+            fields:
+              - { label: Title, name: title, widget: string }
+              - { label: Text, name: text, widget: text }

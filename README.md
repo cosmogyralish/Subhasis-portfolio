@@ -21,3 +21,8 @@ Open `index.html` in a browser, or run `npx serve .`
 3. Merge to `main` when it passes.
 
 See `DESIGN-SYSTEM.md` for colours, type and components.
+
+## Editing the text (admin)
+
+Site text lives in `content/*.json` and is edited at `/admin` (Sveltia CMS).
+Edits are saved to the `staging` branch; merge `staging` into `main` to publish.

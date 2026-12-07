@@ -1,0 +1,114 @@
+{
+  "kicker": "Experience",
+  "headline": "Companies that shaped how I design",
+  "intro": "Five-plus years and one habit: turning business goals into design people understand.",
+  "jobs": [
+    {
+      "role": "Graphic Designer",
+      "company": "Runo AI",
+      "duration": "5 months",
+      "dates": "2026 · Hyderabad",
+      "summary": "Designed for the performance marketing team at an AI conversation and sales intelligence company.",
+      "tags": [
+        "LinkedIn and Meta ads",
+        "Landing page assets",
+        "Product visuals"
+      ],
+      "bullets": [
+        "Designed paid advertising creatives for LinkedIn and Meta campaigns.",
+        "Built conversion-focused visuals around lead generation, revenue leakage, customer journeys and sales intelligence.",
+        "Created social content, carousels, product announcements and brand communication assets.",
+        "Helped set a consistent visual language for the brand across digital touchpoints.",
+        "Turned complex AI and conversation-intelligence features into simple visual concepts, and designed landing page assets and product visuals with the marketing team and leadership."
+      ]
+    },
+    {
+      "role": "Communication Designer",
+      "company": "Tezo Digital Solutions",
+      "duration": "2.5 years",
+      "dates": "2023 – 2026 · Hyderabad",
+      "summary": "Worked with the marketing and sales teams, turning business goals into sales collateral and building culture through internal branding.",
+      "tags": [
+        "Sales and pitch decks",
+        "+50% client engagement and revenue",
+        "Monthly internal newsletter",
+        "Social media creatives",
+        "Website and blog assets",
+        "Video reels",
+        "Internal branding",
+        "Employee of the Month"
+      ],
+      "bullets": [
+        "Worked with the pre-sales team on persuasive presentations that lifted client engagement and revenue by 50%.",
+        "Designed “Tezo Express”, the monthly internal newsletter, in Figma, with interactive touches like 8-bit games and comic strips.",
+        "Created dynamic marketing assets for the website, social media, blogs and video reels.",
+        "Streamlined design workflows for marketing materials, keeping every touchpoint efficient and on brand.",
+        "Bridged business goals and creative execution: high-conversion sales collateral for growth, and interactive internal branding for culture."
+      ]
+    },
+    {
+      "role": "Creative Designer",
+      "company": "Aptronix",
+      "duration": "1 year",
+      "dates": "2022 – 2023 · Hyderabad",
+      "summary": "Worked for India's largest Apple reseller, handling high-volume design across digital and print in a fast retail setting.",
+      "tags": [
+        "Social media creatives",
+        "Google Ads",
+        "Festive GMB ads",
+        "Store launches",
+        "Newspaper inserts",
+        "Hoardings",
+        "Easel standees",
+        "In-store collateral"
+      ],
+      "bullets": [
+        "Ran high-volume marketing campaigns across social media, Google Ads and festive Google My Business ads.",
+        "Supported store launches with print creatives: newspaper inserts, large-format hoardings and easel standees.",
+        "Made information-driven social creatives and in-store collateral that strengthened brand engagement."
+      ]
+    },
+    {
+      "role": "Graphic Designer",
+      "company": "Glocal Marketing Agency",
+      "duration": "1 year",
+      "dates": "2021 – 2022 · Hyderabad",
+      "summary": "In-house designer for T-Hub and Areteans, working on site at both companies across digital and print.",
+      "tags": [
+        "T-Hub",
+        "Areteans",
+        "Banners",
+        "Infographics",
+        "Emailers",
+        "Certificates",
+        "WordPress",
+        "Landing pages",
+        "Brochures",
+        "Case studies",
+        "White papers",
+        "Handbooks",
+        "Flyers"
+      ],
+      "bullets": [
+        "Handled end-to-end design for both brands: banners, infographics, emailers and professional certificates.",
+        "Kept digital assets current in WordPress: page creation, banner uploads and blog updates.",
+        "Designed landing pages and brochures tailored to specific client needs.",
+        "Produced handbooks, case studies, white papers and flyers."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "name": "Bachelor of Commerce",
+      "detail": "Completed"
+    },
+    {
+      "name": "UI/UX design course",
+      "detail": "IIM Skills"
+    }
+  ],
+  "story": {
+    "title": "Started young",
+    "text": "Design has been part of my life since I was young, long before it became my profession."
+  }
+}

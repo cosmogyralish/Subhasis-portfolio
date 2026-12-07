@@ -1,0 +1,59 @@
+{
+  "kicker": "Projects",
+  "headline": "Projects I have delivered",
+  "intro": "Five projects that show how I move from a business problem to a finished design. Full files are on Behance.",
+  "cases": [
+    {
+      "title": "Case 1\nPerformance ads",
+      "tag": "Paid media",
+      "description": "LinkedIn and Meta creatives for Runo AI, built around lead generation, revenue leakage and sales intelligence.",
+      "link": "https://www.behance.net/subhasisbehera",
+      "by": "By Subhasis",
+      "cta": "View on Behance"
+    },
+    {
+      "title": "Case 2\nSales decks",
+      "tag": "Presentation design",
+      "description": "Persuasive pre-sales presentations that lifted client engagement and revenue by 50%.",
+      "link": "https://www.behance.net/subhasisbehera",
+      "by": "By Subhasis",
+      "cta": "View on Behance"
+    },
+    {
+      "title": "Case 3\nBrand and social",
+      "tag": "Visual identity",
+      "description": "A consistent visual language across social posts, carousels, announcements and product visuals.",
+      "link": "https://www.behance.net/subhasisbehera",
+      "by": "By Subhasis",
+      "cta": "View on Behance"
+    },
+    {
+      "title": "Case 4\nInternal newsletter",
+      "tag": "Employee engagement",
+      "description": "A monthly newsletter designed in Figma, with 8-bit games and comic strips people looked forward to.",
+      "link": "https://www.behance.net/subhasisbehera",
+      "by": "By Subhasis",
+      "cta": "View on Behance"
+    }
+  ],
+  "app": {
+    "title": "Case 5\nSubscription and AutoPayment Tracker",
+    "tag": "Mobile app · Research to UI",
+    "description": "A mobile app that puts every subscription and auto-payment in one place, so nothing renews by surprise. I ran the research, shaped the structure and designed the flows and screens in Figma.",
+    "points": [
+      "User research in FigJam",
+      "Affinity mapping",
+      "Information architecture",
+      "Site map and user flows",
+      "Journey maps",
+      "MVP scope and success metrics",
+      "Notification strategy",
+      "Trust and privacy",
+      "Usability test plan",
+      "Microcopy and accessibility",
+      "Design system in Figma"
+    ],
+    "by": "By Subhasis",
+    "meta": "Research in FigJam · Screens in Figma"
+  }
+}
