@@ -1839,6 +1839,11 @@ window.C5J={list:LISTV,set:function(key){reset();CAR.style.display='none';LIST.s
 }
 @media (max-width:400px){.stick .logo2{font-size:19px}.stick{padding-left:14px}.stick .btn{padding:10px 13px}}
 @media (max-width:360px){.stick .logo2{font-size:18px}.stick .mbtn{font-size:0;gap:0;padding:11px 12px}}
+
+/* pop-ups: lock page scroll behind, keep scroll chaining inside */
+html.lbOpen,html.lbOpen body{overflow:hidden!important;overscroll-behavior:none}
+.alb,.rlb{overscroll-behavior:contain}
+.alb .albS,.alb .nlbB{overscroll-behavior:contain}
 </style>
 <script>
 (function(){var s=document.getElementById('stick');if(!s)return;var m=s.querySelector('.mbtn'),p=s.querySelector('.sl');
@@ -2106,4 +2111,21 @@ document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='
 </script>
 
 <script src="content-loader.js" defer></script>
+<script>
+/* pop-ups: lock the page behind any open viewer, and close when the dark area outside the content is clicked */
+(function(){var root=document.documentElement,y=0;
+function openOne(){return document.querySelector('.alb:not([hidden]),.rlb:not([hidden])')}
+function sync(){var on=!!openOne();if(on===root.classList.contains('lbOpen'))return;root.classList.toggle('lbOpen',on)}
+new MutationObserver(sync).observe(document.body,{subtree:true,attributes:true,attributeFilter:['hidden']});
+document.addEventListener('click',function(e){var lb=e.target.closest&&e.target.closest('.alb,.rlb');if(!lb||lb.hidden)return;
+ if(e.target.closest('img,button,a,.dlbC,.rlbBar,.rzoomImg'))return;
+ var x=lb.querySelector('.albBar button,#rclose');if(x)x.click()});
+document.addEventListener('wheel',function(e){var lb=openOne();if(!lb)return;
+ var el=e.target;while(el&&el!==lb){if(el.scrollHeight>el.clientHeight+1&&/auto|scroll/.test(getComputedStyle(el).overflowY))return;el=el.parentNode}
+ e.preventDefault()},{passive:false});
+document.addEventListener('touchmove',function(e){var lb=openOne();if(!lb)return;
+ var el=e.target;while(el&&el!==lb){var cs=getComputedStyle(el);if((el.scrollHeight>el.clientHeight+1&&/auto|scroll/.test(cs.overflowY))||(el.scrollWidth>el.clientWidth+1&&/auto|scroll/.test(cs.overflowX)))return;el=el.parentNode}
+ e.preventDefault()},{passive:false});
+})();
+</script>
 </body></html>
