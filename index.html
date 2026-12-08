@@ -1452,7 +1452,7 @@ o.addEventListener('click',function(){open(true)});addEventListener('keydown',fu
       </article>
     </div>
     <div class="side">
-      <div class="job plain stats"><h3>Impact</h3><div><b>+50%</b><span>revenue from sales decks</span></div><div><b>5+</b><span>years in design</span></div><div><b>3</b><span>employee of the month awards</span></div><div><b>4</b><span>companies designed for</span></div></div>
+      <div class="job plain stats"><h3>Impact</h3><div><b>+50%</b><span>revenue from sales decks</span></div><div><b>5+</b><span>years in design</span></div><div><b>3</b><span>employee of the month awards</span></div><div><b>Monthly</b><span>newsletter that lifted employee engagement</span></div></div>
       <!-- EDIT: education -->
       <div class="job plain">
         <h3>Education</h3>
@@ -1461,7 +1461,7 @@ o.addEventListener('click',function(){open(true)});addEventListener('keydown',fu
           <li><b>UI/UX design course</b>IIM Skills</li>
         </ul>
       </div>
-      <div class="owPill"><span class="owDot"></span>Open to work &middot; Immediate joiner</div>
+      <div class="owPill"><span class="owDot"></span><span><b>Open to work</b> &middot; Immediate joiner</span></div>
     </div>
   </div>
 </section>
@@ -1839,7 +1839,8 @@ window.C5J={list:LISTV,set:function(key){reset();CAR.style.display='none';LIST.s
 @media (max-width:820px){.fcol{justify-self:start;width:min(100%,320px)}}
 .stats{grid-template-columns:repeat(2,1fr);row-gap:14px}
 .stats h3{grid-column:1/-1;text-align:left;margin:0 0 2px}
-.owPill{display:flex;align-items:center;justify-content:center;gap:10px;background:#eaf6e1;border:1px solid #bfe3a4;color:#2b6d33;font:500 13.5px var(--sans);padding:12px 16px;border-radius:99px}
+.owPill{display:inline-flex;align-self:flex-start;align-items:center;gap:9px;background:#eaf6e1;border:1px solid #bfe3a4;color:#2b6d33;font:500 13.5px var(--sans);padding:10px 16px 10px 14px;border-radius:99px}
+.owPill b{font-weight:600}
 /* tools: one merged big grid */
 .tools.t1{max-width:1100px;padding:28px}
 .tools .tgrid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(310px,1fr))}
@@ -2126,6 +2127,7 @@ document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='
 </script>
 
 <script src="content-loader.js" defer></script>
+<script src="variants.js" defer></script>
 <script>
 /* pop-ups: lock the page behind any open viewer, and close when the dark area outside the content is clicked */
 (function(){var root=document.documentElement,y=0;
