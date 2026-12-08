@@ -1452,7 +1452,7 @@ o.addEventListener('click',function(){open(true)});addEventListener('keydown',fu
       </article>
     </div>
     <div class="side">
-      <div class="job plain stats"><h3>Impact</h3><div><b>+50%</b><span>revenue from sales decks</span></div><div><b>5+</b><span>years in design</span></div><div><b>3</b><span>employee of the month awards</span></div><div><b>Monthly</b><span>newsletter that lifted employee engagement</span></div></div>
+      <div class="job plain stats"><h3>Impact</h3><div><b>+50%</b><span>revenue from sales decks</span></div><div><b>5+</b><span>years in design</span></div><div><b>3</b><span>employee of the month awards</span></div><div><b>20+</b><span>newsletters created for employee branding and engagement</span></div></div>
       <!-- EDIT: education -->
       <div class="job plain">
         <h3>Education</h3>
@@ -1461,7 +1461,7 @@ o.addEventListener('click',function(){open(true)});addEventListener('keydown',fu
           <li><b>UI/UX design course</b>IIM Skills</li>
         </ul>
       </div>
-      <div class="owPill"><span class="owDot"></span><span><b>Open to work</b> &middot; Immediate joiner</span></div>
+      <div class="owPill"><span class="c c1"><span class="owDot"></span>Open to work</span><span class="c c2"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#3aa045"/><path d="M5.6 10.4l3 3 5.8-6.4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Immediate joiner</span></div>
     </div>
   </div>
 </section>
@@ -1839,8 +1839,11 @@ window.C5J={list:LISTV,set:function(key){reset();CAR.style.display='none';LIST.s
 @media (max-width:820px){.fcol{justify-self:start;width:min(100%,320px)}}
 .stats{grid-template-columns:repeat(2,1fr);row-gap:14px}
 .stats h3{grid-column:1/-1;text-align:left;margin:0 0 2px}
-.owPill{display:inline-flex;align-self:flex-start;align-items:center;gap:9px;background:#eaf6e1;border:1px solid #bfe3a4;color:#2b6d33;font:500 13.5px var(--sans);padding:10px 16px 10px 14px;border-radius:99px}
-.owPill b{font-weight:600}
+.owPill{display:flex;align-self:flex-start;flex-wrap:wrap;gap:8px}
+.owPill .c{display:inline-flex;align-items:center;gap:8px;border-radius:99px;padding:9px 14px;font:500 13.5px var(--sans)}
+.owPill .c1{background:#eaf6e1;border:1px solid #bfe3a4;color:#2b6d33}
+.owPill .c2{background:#fff;border:1px solid var(--line);color:var(--ink)}
+.owPill .c2 svg{width:14px;height:14px}
 /* tools: one merged big grid */
 .tools.t1{max-width:1100px;padding:28px}
 .tools .tgrid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(310px,1fr))}
@@ -2127,7 +2130,6 @@ document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='
 </script>
 
 <script src="content-loader.js" defer></script>
-<script src="variants.js" defer></script>
 <script>
 /* pop-ups: lock the page behind any open viewer, and close when the dark area outside the content is clicked */
 (function(){var root=document.documentElement,y=0;
@@ -2137,18 +2139,21 @@ new MutationObserver(sync).observe(document.body,{subtree:true,attributes:true,a
 document.addEventListener('click',function(e){var lb=e.target.closest&&e.target.closest('.alb,.rlb');if(!lb||lb.hidden)return;
  if(e.target.closest('img,button,a,.dlbC,.rlbBar,.rzoomImg'))return;
  var x=lb.querySelector('.albBar button,#rclose');if(x)x.click()});
-var wAcc=0,wLast=0,wDone=false,wLock=0;
+var wAcc=0,wLast=0,wIdx=null,wT=0;
 function slideStep(strip,dir){var im=[].slice.call(strip.children).filter(function(n){return n.offsetWidth}),c=strip.scrollLeft+strip.clientWidth/2,best=0,bd=1e9;
  im.forEach(function(m,i){var d=Math.abs(m.offsetLeft+m.offsetWidth/2-c);if(d<bd){bd=d;best=i}});
- var t=im[Math.max(0,Math.min(im.length-1,best+dir))];if(t)strip.scrollTo({left:t.offsetLeft+t.offsetWidth/2-strip.clientWidth/2,behavior:'smooth'})}
+ if(wIdx!==null&&Date.now()-wT<450)best=wIdx;
+ var i=Math.max(0,Math.min(im.length-1,best+dir)),t=im[i];wIdx=i;wT=Date.now();
+ if(t)strip.scrollTo({left:t.offsetLeft+t.offsetWidth/2-strip.clientWidth/2,behavior:'smooth'})}
+/* sideways swipes are left to the browser, so you can keep swiping through every image.
+   A mouse wheel (up/down) moves one image per notch. The page behind never scrolls. */
 document.addEventListener('wheel',function(e){var lb=openOne();if(!lb)return;
- var strip=e.target.closest&&e.target.closest('.albS');
- if(strip){e.preventDefault();var now=Date.now(),d=Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:e.deltaY;
-  if(now-wLast>160){wDone=false;wAcc=0}wLast=now;if(wDone||now<wLock)return;wAcc+=d;
-  if(Math.abs(wAcc)>=24){wDone=true;wLock=now+550;slideStep(strip,wAcc>0?1:-1)}return}
  if(Math.abs(e.deltaX)>Math.abs(e.deltaY))return;
  var el=e.target;while(el&&el!==lb){if(el.scrollHeight>el.clientHeight+1&&/auto|scroll/.test(getComputedStyle(el).overflowY))return;el=el.parentNode}
- e.preventDefault()},{passive:false});
+ e.preventDefault();
+ var strip=e.target.closest&&e.target.closest('.albS');if(!strip)return;
+ var now=Date.now();if(now-wLast>250||(wAcc*e.deltaY<0))wAcc=0;wLast=now;wAcc+=e.deltaY;
+ if(Math.abs(wAcc)>=60){slideStep(strip,wAcc>0?1:-1);wAcc=0}},{passive:false});
 document.addEventListener('touchmove',function(e){var lb=openOne();if(!lb)return;
  var el=e.target;while(el&&el!==lb){var cs=getComputedStyle(el);if((el.scrollHeight>el.clientHeight+1&&/auto|scroll/.test(cs.overflowY))||(el.scrollWidth>el.clientWidth+1&&/auto|scroll/.test(cs.overflowX)))return;el=el.parentNode}
  e.preventDefault()},{passive:false});
