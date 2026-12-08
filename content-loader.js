@@ -92,10 +92,6 @@
         edu.appendChild(li);
       });
     }
-    if (d.story) {
-      var plain = $$('#experience .side .job.plain'), s = plain[plain.length - 1];
-      if (s) { text($('h3', s), d.story.title); text($('p', s), d.story.text); }
-    }
   }
 
   Promise.all([get('about'), get('projects'), get('experience')]).then(function (r) {
