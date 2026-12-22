@@ -41,19 +41,19 @@ collections:
               - { label: Link, name: link, widget: string }
               - { label: Credit, name: by, widget: string }
               - { label: Button text, name: cta, widget: string }
-          - label: Case 5, mobile app
-            name: app
-            widget: object
+          - label: App case studies (5 and 6)
+            name: apps
+            widget: list
+            allow_add: false
+            allow_remove: false
+            label_singular: app
+            summary: "{{fields.title}}"
             fields:
               - { label: Title (new line = second line), name: title, widget: text }
               - { label: Category, name: tag, widget: string }
-              - { label: Description, name: description, widget: text }
-              - label: Bullet points
-                name: points
-                widget: list
-                field: { label: Point, name: point, widget: string }
-              - { label: Credit, name: by, widget: string }
-              - { label: Tools line, name: meta, widget: string }
+              - { label: Short line on the closed card, name: short, widget: text }
+              - { label: Description when open, name: description, widget: text }
+              - { label: Link, name: link, widget: string }
 
       - name: experience
         label: Experience

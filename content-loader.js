@@ -45,15 +45,14 @@
       var m = $$('.m span', el);
       text(m[0], c.by); text(m[1], c.cta);
     });
-    var a = d.app;
-    if (a) {
-      lines($('.c5t h3'), a.title);
-      text($('.c5t small'), a.tag);
-      text($('.c5t > p'), a.description);
-      list($('.c5list'), a.points, 'li');
-      var m2 = $$('.c5m span');
-      text(m2[0], a.by); text(m2[1], a.meta);
-    }
+    var apps = $$('#work .oap .k');               // Case 5 and Case 6
+    (d.apps || []).slice(0, apps.length).forEach(function (a, i) {
+      var el = apps[i];
+      lines($('.cl .h3', el), a.title); lines($('.ol h3', el), a.title);
+      text($('.cl .sm', el), a.tag); text($('.ol small', el), a.tag);
+      text($('.cl .t', el), a.short); text($('.ol .top p', el), a.description);
+      if (a.link) $('.ol .top a', el).setAttribute('href', a.link);
+    });
   }
 
   function experience(d) {

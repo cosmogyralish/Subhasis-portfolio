@@ -1,7 +1,7 @@
 {
   "kicker": "Projects",
   "headline": "Projects I have delivered",
-  "intro": "Five projects that show how I move from a business problem to a finished design. Full files are on Behance.",
+  "intro": "Six projects that show how I move from a business problem to a finished design. Full files are on Behance.",
   "cases": [
     {
       "title": "Case 1\nPerformance ads",
@@ -36,24 +36,20 @@
       "cta": "View on Behance"
     }
   ],
-  "app": {
-    "title": "Case 5\nSubscription and AutoPayment Tracker",
-    "tag": "Mobile app · Research to UI",
-    "description": "A mobile app that puts every subscription and auto-payment in one place, so nothing renews by surprise. I ran the research, shaped the structure and designed the flows and screens in Figma.",
-    "points": [
-      "User research in FigJam",
-      "Affinity mapping",
-      "Information architecture",
-      "Site map and user flows",
-      "Journey maps",
-      "MVP scope and success metrics",
-      "Notification strategy",
-      "Trust and privacy",
-      "Usability test plan",
-      "Microcopy and accessibility",
-      "Design system in Figma"
-    ],
-    "by": "By Subhasis",
-    "meta": "Research in FigJam · Screens in Figma"
-  }
+  "apps": [
+    {
+      "title": "Case 5\nLoop",
+      "tag": "Mobile app · Research to working app",
+      "short": "Reminds you before a subscription charges you, and shows where your money goes.",
+      "description": "Loop reminds you before a subscription charges you, and shows where your money goes each month. I ran the research, designed the flows and screens, and took it to a working app.",
+      "link": "https://loop.subhasisbehera.in"
+    },
+    {
+      "title": "Case 6\nFilingDesk",
+      "tag": "Web app · Redesign to working product",
+      "short": "AI reads the tax papers. A person checks every number before it reaches the return.",
+      "description": "Clients upload their W-2s and 1099s, the AI reads them, and a tax preparer checks every value before it reaches the return. I designed the workflow and took it to a working web app.",
+      "link": "https://filingdesk.subhasisbehera.in"
+    }
+  ]
 }
