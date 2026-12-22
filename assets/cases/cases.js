@@ -4,7 +4,7 @@ var el=document.querySelector('.oap');if(!el)return;
 var RM=matchMedia('(prefers-reduced-motion:reduce)').matches,D=5200,off=null,cur=-1;
 var w=el.querySelector('.owr'),ks=[].slice.call(el.querySelectorAll('.k'));
 /* story tabs: play by themselves until someone picks one */
-function run(ol){var b=[].slice.call(ol.querySelectorAll('.stp button')),s=[].slice.call(ol.querySelectorAll('.sl')),bar=ol.querySelector('.stp'),k=0,auto=!RM,vis=false,tm;
+function run(ol){var b=[].slice.call(ol.querySelectorAll('.stp button')),s=[].slice.call(ol.querySelectorAll('.stsl')),bar=ol.querySelector('.stp'),k=0,auto=!RM,vis=false,tm;
  function go(i){k=(i+b.length)%b.length;b.forEach(function(x,j){x.classList.toggle('on',j===k);x.setAttribute('aria-pressed',j===k)});s.forEach(function(x,j){x.classList.toggle('on',j===k)});clearTimeout(tm);if(auto&&vis){bar.classList.add('auto');tm=setTimeout(function(){go(k+1)},D)}}
  bar.style.setProperty('--dur',D+'ms');
  b.forEach(function(x,i){x.onclick=function(){auto=false;bar.classList.remove('auto');go(i)}});
